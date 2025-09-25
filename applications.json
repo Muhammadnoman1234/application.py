@@ -1,0 +1,53 @@
+[
+  {
+    "firstName": "muhammad Noman Noman",
+    "lastName": "muhammad Noman Noman",
+    "email": "mn202114@gmail.com",
+    "phone": "0349 0872984",
+    "dob": "20003-01-01",
+    "gender": "male",
+    "address": "bilawal Shah Noorani got",
+    "city": "karchi",
+    "zipCode": "78000",
+    "course": "web-dev",
+    "education": "high-school",
+    "experience": "beginner",
+    "goals": "students ",
+    "referral": "friend",
+    "timestamp": "2025-09-23T23:34:37.299208"
+  },
+  {
+    "firstName": "muhammad",
+    "lastName": "anwar",
+    "email": "mn2441258@gmail.com",
+    "phone": "03490872984",
+    "dob": "2003-01-01",
+    "gender": "male",
+    "address": "bilawal Shah Noorani got",
+    "city": "karchi",
+    "zipCode": "78000",
+    "course": "mobile-app",
+    "education": "associate",
+    "experience": "intermediate",
+    "goals": "students ",
+    "referral": "social-media",
+    "timestamp": "2025-09-23T23:50:32.310355"
+  },
+  {
+    "firstName": "muhammad Noman",
+    "lastName": "anwar",
+    "email": "mn202114@gmail.com",
+    "phone": "03490872984",
+    "dob": "2003-01-01",
+    "gender": "male",
+    "address": "bilaw sha noorine goat",
+    "city": "karchi",
+    "zipCode": "78000",
+    "course": "web-dev",
+    "education": "high-school",
+    "experience": "intermediate",
+    "goals": "students ",
+    "referral": "event",
+    "timestamp": "2025-09-24T13:07:52.216172"
+  }
+]
